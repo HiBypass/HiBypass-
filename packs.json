@@ -152,11 +152,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "84.201.180.178",
+              "address": "84.201.145.188",
               "port": 443,
               "users": [
                 {
-                  "id": "87e958f6-45ab-43f6-8f28-4f022e6288b9",
+                  "id": "6bb1c2dc-42bd-486c-8156-89cfd9493f22",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -169,9 +169,9 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "ads.x5.ru",
-            "publicKey": "zYJherUg8rsyTsumgWLweMea_Tp2j4ZpVuRlskKTwiY",
-            "shortId": "92df5620ac107be4",
-            "fingerprint": "firefox"
+            "publicKey": "gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg",
+            "shortId": "a4e0e49255c0",
+            "fingerprint": "qq"
           }
         }
       },
@@ -206,6 +206,35 @@
       },
       {
         "tag": "lte-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "84.201.180.178",
+              "port": 443,
+              "users": [
+                {
+                  "id": "87e958f6-45ab-43f6-8f28-4f022e6288b9",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "ads.x5.ru",
+            "publicKey": "zYJherUg8rsyTsumgWLweMea_Tp2j4ZpVuRlskKTwiY",
+            "shortId": "92df5620ac107be4",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "lte-6",
         "protocol": "vless",
         "settings": {
           "vnext": [
