@@ -94,35 +94,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.225.83.89",
-              "port": 443,
-              "users": [
-                {
-                  "id": "cfa7fab8-9aef-4291-b4a2-9b0fd464457a",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "max.ru",
-            "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-            "shortId": "db04ce8bdb8900f1",
-            "fingerprint": "hellofirefox_120"
-          }
-        }
-      },
-      {
-        "tag": "lte-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "89.125.13.67",
               "port": 8443,
               "users": [
@@ -142,6 +113,35 @@
             "serverName": "max.ru",
             "publicKey": "-Dg4mGAAM5Lwe9ri7Bx5WlYdPBsyYJy-Pai2Z0FGlyc",
             "shortId": "afee962d",
+            "fingerprint": "chrome"
+          }
+        }
+      },
+      {
+        "tag": "lte-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "158.160.197.118",
+              "port": 443,
+              "users": [
+                {
+                  "id": "4d7a559b-6379-41a7-9e51-41ef759846aa",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "ya.ru",
+            "publicKey": "TrAxIFIhSCc4C5IWnGvvAs2cSD_mVag1MlTCJPeLkGg",
+            "shortId": "b9ceed646f470d2d",
             "fingerprint": "chrome"
           }
         }
@@ -181,11 +181,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "84.201.180.178",
+              "address": "84.201.145.188",
               "port": 443,
               "users": [
                 {
-                  "id": "87e958f6-45ab-43f6-8f28-4f022e6288b9",
+                  "id": "6bb1c2dc-42bd-486c-8156-89cfd9493f22",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -198,9 +198,9 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "ads.x5.ru",
-            "publicKey": "zYJherUg8rsyTsumgWLweMea_Tp2j4ZpVuRlskKTwiY",
-            "shortId": "92df5620ac107be4",
-            "fingerprint": "firefox"
+            "publicKey": "gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg",
+            "shortId": "a4e0e49255c0",
+            "fingerprint": "qq"
           }
         }
       },
@@ -239,40 +239,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "158.160.197.118",
+              "address": "84.201.180.178",
               "port": 443,
               "users": [
                 {
-                  "id": "4d7a559b-6379-41a7-9e51-41ef759846aa",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "ya.ru",
-            "publicKey": "TrAxIFIhSCc4C5IWnGvvAs2cSD_mVag1MlTCJPeLkGg",
-            "shortId": "b9ceed646f470d2d",
-            "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "lte-7",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "84.201.145.188",
-              "port": 443,
-              "users": [
-                {
-                  "id": "6bb1c2dc-42bd-486c-8156-89cfd9493f22",
+                  "id": "97b19a9f-3e39-4403-89e1-00edc214af43",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -285,9 +256,9 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "ads.x5.ru",
-            "publicKey": "gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg",
-            "shortId": "a4e0e49255c0",
-            "fingerprint": "qq"
+            "publicKey": "zYJherUg8rsyTsumgWLweMea_Tp2j4ZpVuRlskKTwiY",
+            "shortId": "92df5620ac107be4",
+            "fingerprint": "firefox"
           }
         }
       },
