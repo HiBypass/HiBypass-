@@ -152,35 +152,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "84.201.145.188",
-              "port": 443,
-              "users": [
-                {
-                  "id": "6bb1c2dc-42bd-486c-8156-89cfd9493f22",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "ads.x5.ru",
-            "publicKey": "gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg",
-            "shortId": "a4e0e49255c0",
-            "fingerprint": "qq"
-          }
-        }
-      },
-      {
-        "tag": "lte-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "158.160.228.216",
               "port": 443,
               "users": [
@@ -205,7 +176,7 @@
         }
       },
       {
-        "tag": "lte-5",
+        "tag": "lte-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -230,6 +201,35 @@
             "publicKey": "TrAxIFIhSCc4C5IWnGvvAs2cSD_mVag1MlTCJPeLkGg",
             "shortId": "b9ceed646f470d2d",
             "fingerprint": "chrome"
+          }
+        }
+      },
+      {
+        "tag": "lte-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "84.201.145.188",
+              "port": 443,
+              "users": [
+                {
+                  "id": "6bb1c2dc-42bd-486c-8156-89cfd9493f22",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "ads.x5.ru",
+            "publicKey": "gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg",
+            "shortId": "a4e0e49255c0",
+            "fingerprint": "qq"
           }
         }
       },
